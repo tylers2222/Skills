@@ -1,0 +1,4 @@
+interface:
+  display_name: "Explain From Zero"
+  short_description: "Explain something to a person who is new to it"
+  default_prompt: "Use $explain-from-zero to explain that again as if I'm new."

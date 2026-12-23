@@ -1,0 +1,4 @@
+interface:
+  display_name: "Same Physics"
+  short_description: "Teach the same principle across unrelated industries"
+  default_prompt: "Use $same-physics to explain the principle behind this and show how it works in another industry."
